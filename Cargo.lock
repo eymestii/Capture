@@ -605,6 +605,7 @@ version = "0.1.0"
 dependencies = [
  "capture-core",
  "capture-engine",
+ "crossbeam-channel",
  "dirs",
  "eframe",
  "serde_json",
